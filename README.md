@@ -33,8 +33,7 @@
 
 ✧˚ " Goodbye, Feofan,,
 This time,,, that's what It truly is,," ⋆｡˚ 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31uvazpq7yilheygu4cbrtxlbnty&cover_image=false&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=c0e3ed&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31uvazpq7yilheygu4cbrtxlbnty&cover_image=false&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=c0e3ed&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 <img width="736" height="414" alt="1000023426" src="https://github.com/user-attachments/assets/7d94181b-43db-4480-934b-7941a131d4fc" />
 
