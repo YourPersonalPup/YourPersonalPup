@@ -13,10 +13,10 @@
 <img width="36" height="36" alt="1000023432" src="https://github.com/user-attachments/assets/d4180ee2-6bf5-4e5d-992b-69e3c5e86156" />
  .𖥔 ݁ ˖ Greetings, I'm Drawn, Or you could call me Wynn as well,⊹ ࣪ ˖
 
-![APAFEM](https://img.shields.io/badge/APAFEM-E1F0FF?style=flat)
-![Boundary Breaker DNI](https://img.shields.io/badge/Boundary%20Breaker%20DNI-⚠-536E91?style=flat&labelColor=FCFFFF)
-![468](https://img.shields.io/badge/469-456175?style=flat)
-![4w3](https://img.shields.io/badge/4w3-F5FFFF?style=flat)
+![APAFEM](https://img.shields.io/badge/APAFEM-536E91?style=flat)
+![Boundary Breaker DNI](https://img.shields.io/badge/Boundary%20Breaker%20DNI-⚠-E1F0FF?style=flat&labelColor=FCFFFF)
+![468](https://img.shields.io/badge/469-F5FFFF?style=flat)
+![4w3](https://img.shields.io/badge/4w3-456175?style=flat)
 
 ‎ . ݁⋆ ۶Introvert,, sx/spৎ ݁˖ . ݁
 
