@@ -26,7 +26,7 @@
 <img width="1500" height="200" alt="1000023438" src="https://github.com/user-attachments/assets/33fda4e5-6507-4ec2-a30c-97616291d476" />
 
 
-✚˚. ᵎᵎ Basic DNI criteria, ESPECIALLY THOSE UNBELIEVABLY RUDE PEOPLE, PLEASE STOP SPAMMING 'FAHH' INTO MY FACE,,ـــــــــﮩ٨ـ!<img width="36" height="36" alt="1000023452" src="https://github.com/user-attachments/assets/a9ee7d87-d7a0-4089-aef0-4f1a31f62082" />
+✚˚. ᵎᵎ Basic DNI criteria, ESPECIALLY THOSE UNBELIEVABLY RUDE PEOPLE, PLEASE STOP SPAMMING 'FAHH' INTO MY FACE,,ـــــــــﮩ٨ـ!<img width="36" height="36" alt="1000023454" src="https://github.com/user-attachments/assets/19b467f4-61a1-4557-85d0-5d316d8ab27e" />
 
  𑣲ᢉ𐭩Im rlly shy so u need 2 int first(╥ ᴗ ╥),,Or I will when I'm feelin bold,,𓏵
 
