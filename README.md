@@ -27,7 +27,5 @@
 
 ``𓂃˚˖𓍢ִ໋"I promise, you won't find another person more sincere than me in this world," Hua Cheng replied.༉‧₊˚.``
 
-<img width="540" height="275" alt="1000023618" src="https://github.com/user-attachments/assets/ce240eb9-24a2-4007-a807-485fde89110c" />
-
 </div>
 
