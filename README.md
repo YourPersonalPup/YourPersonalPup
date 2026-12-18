@@ -23,9 +23,9 @@
 * Ta và **người**, là trời sinh một cặp
 <img width="736" height="275" alt="1000023625" src="https://github.com/user-attachments/assets/26ec9b82-fa65-47f8-94c8-3e8faf6d0830" />
 
-``゛ ⸝⸝.⋆Xie Lian felt even more deflated at those words. "You're so insincere..."𓍯𓂃``
+``Xie Lian felt even more deflated at those words. "You're so insincere..."𓍯𓂃``
 
-``𓂃˚˖𓍢ִ໋"I promise, you won't find another person more sincere than me in this world," Hua Cheng replied.༉‧₊˚.``
+``𓂃"I promise, you won't find another person more sincere than me in this world," Hua Cheng replied.``
 
 </div>
 
