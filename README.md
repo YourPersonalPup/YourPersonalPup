@@ -1,7 +1,6 @@
 <div align="center">
 
-<img width="1436" height="736" alt="1000023650" src="https://github.com/user-attachments/assets/b3875d5a-fd2d-440f-b876-a93569500899" />
-
+  <img width="1308" height="736" alt="1000023662" src="https://github.com/user-attachments/assets/5c29ea44-eac0-4482-b268-af8d4a53e9c7" />
 
 ## ⌞"我和你 最天生一对"⌝
 
