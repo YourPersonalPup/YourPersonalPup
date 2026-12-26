@@ -7,7 +7,7 @@
 
 ``Wǒ hé nǐ zùi tiān shēng yī dùi``
 
-* Ta và **người**, là trời sinh một cặp <img width="10" height="10" alt="1000023696" src="https://github.com/user-attachments/assets/49250fb2-99a6-4cdc-8c5e-e9e3f4348913" />
+* Ta và **người**, là trời sinh một cặp <img width="50" height="50" alt="1000023696" src="https://github.com/user-attachments/assets/49250fb2-99a6-4cdc-8c5e-e9e3f4348913" />
 
 
 ``Xie Lian felt even more deflated at those words. "You're so insincere..."𓍯𓂃``
